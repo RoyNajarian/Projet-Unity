@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5be8a386f8880c6f857b9023a6e1d53, type: 3}
+  m_Name: Ingenieur
+  m_EditorClassIdentifier: Assembly-CSharp::Role
+  m_RoleName: "Ing\xE9nieur"
+  m_Color: {r: 0.8862745, g: 0.5411765, b: 0.2627451, a: 1}
+  m_IsHidden: 0
+  m_Icon: {fileID: 21300000, guid: 12a4e9f1920641be942f856a51fc0927, type: 3}
+  m_Ability: "Une fois par partie, remplace un outil manquant lors d'une r\xE9paration."
+  m_Info: "Pont B, r\xE9paration, quart de jour"
